@@ -1,56 +1,192 @@
-# Welcome to your Expo app 👋
+# 📚 MateMágico - Frontend
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Aplicação mobile desenvolvida como parte do Trabalho de Conclusão de Curso (TCC) do curso de Análise e Desenvolvimento de Sistemas do IFPB.
 
-## Get started
+O **MateMágico** é uma plataforma gamificada voltada ao ensino de matemática para crianças com Transtorno do Espectro Autista (TEA), utilizando atividades interativas, personalização do ambiente e recursos multimídia para tornar o processo de aprendizagem mais acessível, envolvente e inclusivo.
 
-1. Install dependencies
+## 📱 Funcionalidades
 
-   ```bash
-   npm install
-   ```
+- Cadastro e autenticação de usuários
+- Configuração do perfil da criança
+- Escolha e personalização de personagens
+- Jornada de aprendizagem gamificada
+- Missões e atividades matemáticas
+- Sistema de progresso
+- Feedback visual e sonoro
+- Interface adaptada para crianças
+- Integração com API REST do MateMágico
 
-2. Start the app
+---
 
-   ```bash
-   npx expo start
-   ```
+## 🚀 Tecnologias Utilizadas
 
-In the output, you'll find options to open the app in a
+### Framework
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- React Native
+- Expo
+- Expo Router
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+### Linguagem
 
-## Get a fresh project
+- TypeScript
 
-When you're ready, run:
+### Comunicação
 
-```bash
-npm run reset-project
+- Axios
+
+### Armazenamento
+
+- Async Storage
+
+### Interface
+
+- React Native SVG
+- Expo Linear Gradient
+- Expo Image
+- Expo Glass Effect
+- Lucide React Native
+
+### Navegação
+
+- Expo Router
+
+### Recursos
+
+- Expo AV
+- Expo Font
+- Expo Splash Screen
+
+### Gráficos
+
+- React Native Gifted Charts
+
+---
+
+## 📂 Estrutura do Projeto
+
+```
+src/
+│
+├── app/
+│   ├── activities
+│   ├── dashboard
+│   ├── explore
+│   ├── hero-setup
+│   ├── character-setup
+│   ├── profile-setup
+│   ├── play-activity
+│   ├── play-mission
+│   ├── progress-screen
+│   └── ...
+│
+├── components/
+│
+├── constants/
+│
+├── contexts/
+│
+└── services/
+
+assets/
+│
+├── activities/
+├── missoes/
+├── audio/
+└── imagens
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-### Other setup steps
+## ⚙️ Pré-requisitos
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+- Node.js
+- npm ou yarn
+- Expo CLI
+- Android Studio ou Expo Go
 
-## Learn more
+---
 
-To learn more about developing your project with Expo, look at the following resources:
+## ▶️ Executando o Projeto
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+### Clone o repositório
 
-## Join the community
+```bash
+git clone https://github.com/KarlosMessyas/app-matemagico.git
+```
 
-Join our community of developers creating universal apps.
+### Entre na pasta
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+```bash
+cd app-matemagico
+```
+
+### Instale as dependências
+
+```bash
+npm install
+```
+
+### Execute o projeto
+
+```bash
+npm start
+```
+
+ou
+
+```bash
+npx expo start
+```
+
+---
+
+## 📱 Executando em Plataformas
+
+Android
+
+```bash
+npm run android
+```
+
+iOS
+
+```bash
+npm run ios
+```
+
+Web
+
+```bash
+npm run web
+```
+
+---
+
+## 🔗 Backend
+
+Esta aplicação consome a API do projeto MateMágico disponível em:
+
+https://github.com/KarlosMessyas/api_matemagico
+
+---
+
+## 📖 Objetivo Acadêmico
+
+Este projeto foi desenvolvido como Trabalho de Conclusão de Curso (TCC) do curso de Análise e Desenvolvimento de Sistemas do Instituto Federal da Paraíba (IFPB).
+
+Seu principal objetivo é proporcionar uma ferramenta de apoio ao ensino da matemática para crianças com Transtorno do Espectro Autista (TEA), utilizando princípios de gamificação, acessibilidade e aprendizagem personalizada.
+
+---
+
+## 👨‍💻 Autor
+
+**Karlos Messyas Paulino**
+
+- GitHub: https://github.com/KarlosMessyas
+- LinkedIn: https://www.linkedin.com/in/karlos-messyas-da-silva-paulino-15b5a6341/
+
+---
+
+## 📄 Licença
+
+Este projeto foi desenvolvido para fins acadêmicos.
